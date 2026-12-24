@@ -1,0 +1,80 @@
+
+.atelier-winter-banner {
+  width: 100%;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  padding: 55px 8%;
+  box-sizing: border-box;
+
+  background-color: #c9b9a8;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(25, 20, 17, 0.62),
+      rgba(25, 20, 17, 0.08)
+    ),
+    url("https://images.unsplash.com/photo-1677444577498-83a6d5ff32c2?auto=format&fit=crop&w=1800&q=85");
+
+  background-size: cover;
+  background-position: center 40%;
+  background-repeat: no-repeat;
+}
+
+.atelier-winter-content {
+  color: white;
+  max-width: 550px;
+}
+
+.atelier-winter-label {
+  font-size: 13px;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+}
+
+.atelier-winter-content h1 {
+  font-size: 45px;
+  line-height: 1.2;
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+
+.atelier-winter-description {
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.atelier-winter-shop {
+  background: white;
+  color: #222;
+  border: 1px solid white;
+  padding: 14px 25px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.atelier-winter-shop:hover {
+  background: #7b263a;
+  border-color: #7b263a;
+  color: white;
+}
+
+@media (max-width: 576px) {
+  .atelier-winter-banner {
+    min-height: 350px;
+    padding: 35px 7%;
+    background-position: center;
+  }
+
+  .atelier-winter-content h1 {
+    font-size: 29px;
+  }
+
+  .atelier-winter-description {
+    font-size: 14px;
+  }
+}

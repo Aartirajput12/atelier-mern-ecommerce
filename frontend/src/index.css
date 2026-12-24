@@ -1,0 +1,174 @@
+/* .carousel-item h5 {
+  font-family: "Italianno", cursive;
+  font-weight: 400;
+  font-style: normal;
+} */
+
+
+/* Main carousel */
+#carouselExampleCaptions {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  background: #f5f0eb;
+}
+
+#carouselExampleCaptions .carousel-item {
+  height: 820px;
+  position: relative;
+}
+
+/* Banner image */
+.carousel-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+/* Dark gradient overlay */
+.fashion-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.05) 0%,
+    rgba(0, 0, 0, 0.15) 48%,
+    rgba(0, 0, 0, 0.65) 100%
+  );
+}
+
+/* Text positioning */
+.fashion-caption {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  right: 0;
+  bottom: auto;
+  transform: translateY(-50%);
+  text-align: center;
+  width: 50%;
+  padding: 30px;
+  z-index: 2;
+}
+
+/* Small subtitle */
+.fashion-subtitle {
+  font-size: 14px;
+  letter-spacing: 5px;
+  font-weight: 600;
+  color: #f2d5bd;
+  margin-bottom: 22px;
+}
+
+/* Main heading */
+.fashion-title {
+  font-family: Georgia, serif;
+  font-size: clamp(55px, 7vw, 100px);
+  line-height: 0.98;
+  font-weight: 700;
+  letter-spacing: -3px;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.fashion-title span {
+  color: #e9c3a5;
+}
+
+/* Description */
+.fashion-description {
+  font-size: 17px;
+  letter-spacing: 0.5px;
+  color: #fff;
+  margin-bottom: 30px;
+}
+
+/* Shop button */
+.fashion-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  padding: 15px 28px;
+  background: #fff;
+  color: #222;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  transition: all 0.3s ease;
+}
+
+.fashion-btn:hover {
+  background: #d5a987;
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+.fashion-btn span {
+  font-size: 20px;
+}
+
+/* Carousel indicators */
+#carouselExampleCaptions .carousel-indicators {
+  z-index: 3;
+}
+
+#carouselExampleCaptions .carousel-indicators button {
+  width: 35px;
+  height: 4px;
+  border: 0;
+  margin: 0 5px;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  #carouselExampleCaptions .carousel-item {
+    height: 480px;
+  }
+
+  .carousel-img {
+    object-position: 60% center;
+  }
+
+  .fashion-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.65),
+      rgba(0, 0, 0, 0.15)
+    );
+  }
+
+  .fashion-caption {
+    left: 7%;
+    width: 85%;
+  }
+
+  .fashion-title {
+    font-size: clamp(48px, 11vw, 68px);
+    letter-spacing: -2px;
+  }
+
+  .fashion-subtitle {
+    font-size: 11px;
+    letter-spacing: 3px;
+  }
+
+  .fashion-description {
+    font-size: 14px;
+  }
+
+  .fashion-btn {
+    padding: 12px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  #carouselExampleCaptions .carousel-item {
+    height: 400px;
+  }
+
+  .fashion-title {
+    font-size: 46px;
+  }
+}

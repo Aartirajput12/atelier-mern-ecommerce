@@ -1,0 +1,155 @@
+
+.winter-page {
+  width: 100%;
+  padding: 55px 5%;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+.winter-page-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.winter-page-heading p {
+  color: #9b5262;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+
+.winter-page-heading h1 {
+  font-size: 38px;
+  color: #292323;
+  margin: 12px 0;
+}
+
+.winter-page-heading span {
+  color: #777;
+  font-size: 15px;
+}
+
+.winter-product-grid {
+  max-width: 1250px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.winter-card {
+  border: 1px solid #eee;
+  background: white;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+/* .winter-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.10);
+} */
+
+.winter-card-image {
+  height: 340px;
+  position: relative;
+  overflow: hidden;
+  background: #f5f1ef;
+}
+
+.winter-card-image img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+/* .winter-card:hover .winter-card-image img {
+  transform: scale(1.05);
+} */
+
+.winter-product-label {
+  position: absolute;
+  top: 13px;
+  left: 13px;
+  background: #7b263a;
+  color: white;
+  padding: 7px 10px;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.winter-card-details {
+  padding: 18px;
+  text-align: center;
+}
+
+.winter-card-details h3 {
+  color: #292323;
+  font-size: 17px;
+  margin: 0 0 10px;
+}
+
+.winter-product-price {
+  color: #7b263a;
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 17px;
+}
+
+.winter-card-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.winter-card-buttons button {
+  flex: 1;
+  padding: 11px 7px;
+  border: 1px solid #7b263a;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.winter-add-button {
+  color: #7b263a;
+  background: white;
+}
+
+.winter-add-button:hover {
+  color: white;
+  background: #7b263a;
+}
+
+.winter-buy-button {
+  color: white;
+  background: #7b263a;
+}
+
+.winter-buy-button:hover {
+  background: #541827;
+}
+
+@media (max-width: 900px) {
+  .winter-product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .winter-page {
+    padding: 35px 14px;
+  }
+
+  .winter-page-heading h1 {
+    font-size: 29px;
+  }
+
+  .winter-product-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .winter-card-image {
+    height: 350px;
+  }
+}
