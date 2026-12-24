@@ -3,7 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import "./Auth.css";
 
 // backend URL
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8000";                     
+const API_URL = "http://10.71.29.25:8000";                   
 
 export default function Sign() {
   const navigate = useNavigate();
@@ -28,17 +28,21 @@ export default function Sign() {
   const handleSubmit = async (event) => {
     event.preventDefault();
     setMessage("");
-    if (Number(form.age) < 18) 
-      return 
-    setMessage("You must be at least 18 years old.");
-    if (!/^[0-9]{10}$/.test(form.mobile))
-       return setMessage("Enter a valid 10-digit mobile number.");
-    if (form.password.length < 8) 
-      return 
-    setMessage("Password must contain at least 8 characters.");
-    if (form.password !== form.cpass)
-       return 
-      setMessage("Passwords do not match.");
+    if (Number(form.age) < 18) {
+  return setMessage("You must be at least 18 years old.");
+}
+
+if (!/^[0-9]{10}$/.test(form.mobile)) {
+  return setMessage("Enter a valid 10-digit mobile number.");
+}
+
+if (form.password.length < 8) {
+  return setMessage("Password must contain at least 8 characters.");
+}
+
+if (form.password !== form.cpass) {
+  return setMessage("Passwords do not match.");
+}
 
 
       // frontend communicates with Express backend.
