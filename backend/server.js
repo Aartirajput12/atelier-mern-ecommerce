@@ -1,31 +1,3 @@
-// // 
-// const express = require("express");                                    //Creates our backend server and APIs.
-// const mongoose = require("mongoose");                                  //Connects Node.js with MongoDB.
-// const cors = require("cors");         //Cross-Origin Resource Sharing.Allows React frontend to communicate with the backend
-// require("dotenv").config();                                             //Reads environment variables from the .env file.
-
-// const authRoutes = require("./routes/authRoutes");
-
-// const app = express();
-
-// app.use(cors());
-// app.use(express.json());
-
-// // Authentication routes
-// app.use("/api/auth", authRoutes);
-
-// // Connect MongoDB
-// mongoose.connect(process.env.MONGO_URI)
-//   .then(() => {
-//     console.log("MongoDB connected successfully");
-
-//     app.listen(process.env.PORT || 8000, () => {
-//       console.log("Server running on port 8000");
-//     });
-//   })
-//   .catch((error) => {
-//     console.log("MongoDB connection error:", error);
-//   });
 
 const express = require("express");
 const mongoose = require("mongoose");
@@ -43,6 +15,11 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+// Test route
+app.get("/", (req, res) => {
+  res.send("Atelier Backend is Running Successfully!");
+});
+
 // Authentication APIs
 app.use("/api/auth", authRoutes);
 
@@ -56,7 +33,7 @@ mongoose.connect(process.env.MONGO_URI)
 
     const PORT = process.env.PORT || 8000;
 
-    app.listen(PORT, () => {
+    app.listen(PORT, "0.0.0.0", () => {
       console.log(`Server running on port ${PORT}`);
     });
   })
